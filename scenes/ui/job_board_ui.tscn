@@ -1,0 +1,99 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/job_board_ui.gd" id="1_script"]
+
+[node name="JobBoardUI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -350.0
+offset_top = -250.0
+offset_right = 350.0
+offset_bottom = 250.0
+
+[node name="TitleLabel" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -50.0
+offset_top = 10.0
+offset_right = 50.0
+offset_bottom = 35.0
+text = "JOB BOARD"
+horizontal_alignment = 1
+
+[node name="FilterRow" type="HBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 10.0
+offset_top = 40.0
+offset_right = -10.0
+offset_bottom = 70.0
+alignment = 1
+
+[node name="AllBtn" type="Button" parent="Panel/FilterRow"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+text = "All"
+
+[node name="ResidentialBtn" type="Button" parent="Panel/FilterRow"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Residential"
+
+[node name="CommercialBtn" type="Button" parent="Panel/FilterRow"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+text = "Commercial"
+
+[node name="OutdoorBtn" type="Button" parent="Panel/FilterRow"]
+custom_minimum_size = Vector2(80, 0)
+layout_mode = 2
+text = "Outdoor"
+
+[node name="HSplit" type="HSplitContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 80.0
+offset_right = -10.0
+offset_bottom = -50.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/HSplit"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+
+[node name="JobList" type="VBoxContainer" parent="Panel/HSplit/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="JobDetails" type="VBoxContainer" parent="Panel/HSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CloseButton" type="Button" parent="Panel"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = -10.0
+text = "Close"

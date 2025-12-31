@@ -1,0 +1,457 @@
+{
+    "_schema": {
+        "tool_type": "cloth | sponge | brush | scraper | container | machine",
+        "absorbency": "0-100, how well it holds liquid",
+        "stiffness": "0-100, scrubbing power vs surface damage risk",
+        "durability": "uses before wearing out",
+        "effectiveness": "multiplier per stain type"
+    },
+    "microfiber_cloth": {
+        "display_name": "Microfiber Cloth",
+        "description": "Ultra-soft cloth that traps dust and absorbs liquid",
+        "tool_type": "cloth",
+        "absorbency": 90,
+        "stiffness": 5,
+        "durability": 200,
+        "cost": 5,
+        "unlock_level": 0,
+        "effectiveness": {
+            "dust": 2.0,
+            "hard_water": 1.5,
+            "grease": 1.2
+        },
+        "best_for": [
+            "dusting",
+            "polishing",
+            "drying"
+        ],
+        "icon": "cloth"
+    },
+    "cotton_rag": {
+        "display_name": "Cotton Rag",
+        "description": "Basic cotton cloth for general cleaning",
+        "tool_type": "cloth",
+        "absorbency": 70,
+        "stiffness": 10,
+        "durability": 100,
+        "cost": 2,
+        "unlock_level": 0,
+        "effectiveness": {
+            "dust": 1.2,
+            "mud": 1.3
+        },
+        "best_for": [
+            "general",
+            "wiping"
+        ],
+        "icon": "cloth"
+    },
+    "scrub_sponge": {
+        "display_name": "Scrub Sponge",
+        "description": "Dual-sided sponge with soft and abrasive surfaces",
+        "tool_type": "sponge",
+        "absorbency": 80,
+        "stiffness": 40,
+        "durability": 75,
+        "cost": 3,
+        "unlock_level": 0,
+        "effectiveness": {
+            "grease": 1.5,
+            "food_grease": 1.4,
+            "soap_scum": 1.3
+        },
+        "best_for": [
+            "dishes",
+            "counters",
+            "light_scrubbing"
+        ],
+        "icon": "sponge"
+    },
+    "steel_wool": {
+        "display_name": "Steel Wool",
+        "description": "Metal fibers for heavy scrubbing - can scratch!",
+        "tool_type": "sponge",
+        "absorbency": 20,
+        "stiffness": 95,
+        "durability": 30,
+        "cost": 4,
+        "unlock_level": 5,
+        "effectiveness": {
+            "rust": 1.8,
+            "food_grease": 1.6,
+            "paint_dried": 1.4
+        },
+        "damages": [
+            "glass",
+            "plastic",
+            "wood",
+            "stainless_steel"
+        ],
+        "best_for": [
+            "heavy_buildup",
+            "rust"
+        ],
+        "icon": "steel_wool"
+    },
+    "soft_brush": {
+        "display_name": "Soft Brush",
+        "description": "Gentle bristles for delicate surfaces",
+        "tool_type": "brush",
+        "absorbency": 10,
+        "stiffness": 20,
+        "durability": 150,
+        "cost": 6,
+        "unlock_level": 0,
+        "effectiveness": {
+            "dust": 1.4,
+            "mud": 1.2
+        },
+        "best_for": [
+            "upholstery",
+            "fabric",
+            "delicate"
+        ],
+        "icon": "brush"
+    },
+    "stiff_brush": {
+        "display_name": "Stiff Brush",
+        "description": "Firm bristles for tough scrubbing",
+        "tool_type": "brush",
+        "absorbency": 5,
+        "stiffness": 70,
+        "durability": 120,
+        "cost": 8,
+        "unlock_level": 3,
+        "effectiveness": {
+            "grease": 1.4,
+            "mold": 1.5,
+            "mildew": 1.5,
+            "graffiti": 1.3
+        },
+        "best_for": [
+            "grout",
+            "tile",
+            "outdoor"
+        ],
+        "icon": "brush"
+    },
+    "wire_brush": {
+        "display_name": "Wire Brush",
+        "description": "Metal bristles for heavy-duty cleaning",
+        "tool_type": "brush",
+        "absorbency": 0,
+        "stiffness": 100,
+        "durability": 80,
+        "cost": 10,
+        "unlock_level": 8,
+        "effectiveness": {
+            "rust": 2.0,
+            "paint_dried": 1.6,
+            "tar": 1.4
+        },
+        "damages": [
+            "wood",
+            "plastic",
+            "painted_surfaces"
+        ],
+        "best_for": [
+            "metal",
+            "concrete",
+            "rust"
+        ],
+        "icon": "wire_brush"
+    },
+    "detail_brush": {
+        "display_name": "Detail Brush",
+        "description": "Small brush for tight spaces and corners",
+        "tool_type": "brush",
+        "absorbency": 5,
+        "stiffness": 30,
+        "durability": 100,
+        "cost": 4,
+        "unlock_level": 2,
+        "effectiveness": {
+            "grout_stains": 1.6,
+            "corners": 2.0
+        },
+        "best_for": [
+            "grout",
+            "corners",
+            "details"
+        ],
+        "icon": "toothbrush"
+    },
+    "plastic_scraper": {
+        "display_name": "Plastic Scraper",
+        "description": "Safe scraper for most surfaces",
+        "tool_type": "scraper",
+        "absorbency": 0,
+        "stiffness": 50,
+        "durability": 200,
+        "cost": 5,
+        "unlock_level": 0,
+        "effectiveness": {
+            "gum": 1.8,
+            "wax": 1.6,
+            "paint_dried": 1.2
+        },
+        "best_for": [
+            "gum",
+            "wax",
+            "stickers"
+        ],
+        "icon": "scraper"
+    },
+    "metal_scraper": {
+        "display_name": "Metal Scraper",
+        "description": "Heavy-duty scraper for tough buildup",
+        "tool_type": "scraper",
+        "absorbency": 0,
+        "stiffness": 85,
+        "durability": 300,
+        "cost": 8,
+        "unlock_level": 5,
+        "effectiveness": {
+            "paint_dried": 1.8,
+            "tar": 1.6,
+            "adhesive_residue": 1.5
+        },
+        "damages": [
+            "glass",
+            "plastic",
+            "wood"
+        ],
+        "best_for": [
+            "paint",
+            "tar",
+            "heavy_buildup"
+        ],
+        "icon": "scraper"
+    },
+    "razor_blade": {
+        "display_name": "Razor Blade Scraper",
+        "description": "Precision scraper for glass and hard surfaces",
+        "tool_type": "scraper",
+        "absorbency": 0,
+        "stiffness": 95,
+        "durability": 50,
+        "cost": 6,
+        "unlock_level": 6,
+        "effectiveness": {
+            "paint_dried": 2.0,
+            "adhesive_residue": 1.8,
+            "hard_water": 1.4
+        },
+        "only_safe_on": [
+            "glass",
+            "tile",
+            "metal"
+        ],
+        "best_for": [
+            "glass",
+            "paint",
+            "stickers"
+        ],
+        "icon": "razor"
+    },
+    "mop": {
+        "display_name": "Mop",
+        "description": "Floor cleaning tool for large areas",
+        "tool_type": "cloth",
+        "absorbency": 85,
+        "stiffness": 15,
+        "durability": 150,
+        "cost": 15,
+        "unlock_level": 0,
+        "effectiveness": {
+            "dust": 1.3,
+            "mud": 1.4,
+            "spills": 1.8
+        },
+        "surface_coverage": 5.0,
+        "best_for": [
+            "floors",
+            "large_areas"
+        ],
+        "icon": "mop"
+    },
+    "broom": {
+        "display_name": "Broom",
+        "description": "Sweeping tool for dry debris",
+        "tool_type": "brush",
+        "absorbency": 0,
+        "stiffness": 25,
+        "durability": 300,
+        "cost": 10,
+        "unlock_level": 0,
+        "effectiveness": {
+            "dust": 1.5,
+            "debris": 2.0
+        },
+        "dry_only": true,
+        "surface_coverage": 4.0,
+        "best_for": [
+            "sweeping",
+            "dry_debris"
+        ],
+        "icon": "broom"
+    },
+    "vacuum": {
+        "display_name": "Vacuum Cleaner",
+        "description": "Electric suction for dust and debris",
+        "tool_type": "machine",
+        "absorbency": 0,
+        "stiffness": 0,
+        "durability": 500,
+        "cost": 100,
+        "unlock_level": 10,
+        "effectiveness": {
+            "dust": 2.5,
+            "debris": 2.0,
+            "pet_hair": 2.0
+        },
+        "requires_power": true,
+        "surface_coverage": 3.0,
+        "best_for": [
+            "carpet",
+            "dust",
+            "debris"
+        ],
+        "icon": "vacuum"
+    },
+    "steam_cleaner": {
+        "display_name": "Steam Cleaner",
+        "description": "High-temperature steam for deep cleaning",
+        "tool_type": "machine",
+        "absorbency": 0,
+        "stiffness": 0,
+        "durability": 400,
+        "cost": 150,
+        "unlock_level": 15,
+        "effectiveness": {
+            "grease": 2.0,
+            "gum": 1.8,
+            "wax": 2.0,
+            "mold": 1.6,
+            "mildew": 1.6
+        },
+        "provides_heat": true,
+        "requires_power": true,
+        "best_for": [
+            "grease",
+            "sanitizing",
+            "gum"
+        ],
+        "icon": "steam"
+    },
+    "pressure_washer": {
+        "display_name": "Pressure Washer",
+        "description": "High-pressure water for outdoor cleaning",
+        "tool_type": "machine",
+        "absorbency": 0,
+        "stiffness": 80,
+        "durability": 600,
+        "cost": 200,
+        "unlock_level": 20,
+        "effectiveness": {
+            "mud": 2.5,
+            "mold": 2.0,
+            "algae": 2.5,
+            "graffiti": 1.5,
+            "bird_droppings": 2.0
+        },
+        "outdoor_only": true,
+        "requires_power": true,
+        "surface_coverage": 6.0,
+        "damages": [
+            "wood",
+            "old_paint",
+            "mortar"
+        ],
+        "best_for": [
+            "outdoor",
+            "concrete",
+            "siding"
+        ],
+        "icon": "pressure_washer"
+    },
+    "spray_bottle": {
+        "display_name": "Spray Bottle",
+        "description": "Refillable bottle for applying cleaning solutions",
+        "tool_type": "container",
+        "capacity": 500,
+        "spray_rate": 5,
+        "durability": 500,
+        "cost": 5,
+        "unlock_level": 0,
+        "best_for": [
+            "applying_chemicals"
+        ],
+        "icon": "spray_bottle"
+    },
+    "bucket": {
+        "display_name": "Bucket",
+        "description": "Large container for mixing and soaking",
+        "tool_type": "container",
+        "capacity": 5000,
+        "durability": 1000,
+        "cost": 8,
+        "unlock_level": 0,
+        "best_for": [
+            "mixing",
+            "soaking",
+            "mopping"
+        ],
+        "icon": "bucket"
+    },
+    "squeegee": {
+        "display_name": "Squeegee",
+        "description": "Rubber blade for streak-free glass",
+        "tool_type": "scraper",
+        "absorbency": 0,
+        "stiffness": 20,
+        "durability": 200,
+        "cost": 8,
+        "unlock_level": 2,
+        "effectiveness": {
+            "hard_water": 1.8,
+            "soap_scum": 1.4
+        },
+        "only_safe_on": [
+            "glass",
+            "tile",
+            "smooth_surfaces"
+        ],
+        "streak_free": true,
+        "best_for": [
+            "windows",
+            "glass",
+            "mirrors"
+        ],
+        "icon": "squeegee"
+    },
+    "pumice_stone": {
+        "display_name": "Pumice Stone",
+        "description": "Natural abrasive for toilet rings and rust",
+        "tool_type": "scraper",
+        "absorbency": 30,
+        "stiffness": 75,
+        "durability": 50,
+        "cost": 6,
+        "unlock_level": 4,
+        "effectiveness": {
+            "lime_scale": 1.8,
+            "rust": 1.5,
+            "toilet_ring": 2.0
+        },
+        "only_safe_on": [
+            "porcelain",
+            "tile"
+        ],
+        "best_for": [
+            "toilet",
+            "lime_scale"
+        ],
+        "icon": "pumice"
+    }
+}

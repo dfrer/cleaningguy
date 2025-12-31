@@ -1,0 +1,509 @@
+{
+  "_schema": {
+    "solubility": "water | oil | alcohol | insoluble",
+    "layer_depth": "surface | embedded | stained",
+    "heat_response": "softens | sets | neutral",
+    "adhesion": "0-100 (higher = harder to remove)",
+    "ph": "0-14 (affects neutralization)",
+    "difficulty": "1-5 star rating"
+  },
+  "grease": {
+    "display_name": "Grease",
+    "description": "Cooking oil and fat residue",
+    "solubility": "oil",
+    "adhesion": 60,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 3,
+    "surface_types": [
+      "metal",
+      "tile",
+      "plastic",
+      "glass"
+    ],
+    "color": "#8B7355"
+  },
+  "dust": {
+    "display_name": "Dust",
+    "description": "Fine particles and debris",
+    "solubility": "water",
+    "adhesion": 15,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "neutral",
+    "difficulty": 1,
+    "surface_types": [
+      "all"
+    ],
+    "color": "#A09080"
+  },
+  "mud": {
+    "display_name": "Mud",
+    "description": "Dried dirt and soil",
+    "solubility": "water",
+    "adhesion": 45,
+    "layer_depth": "surface",
+    "ph": 6,
+    "heat_response": "neutral",
+    "difficulty": 2,
+    "surface_types": [
+      "tile",
+      "concrete",
+      "fabric",
+      "carpet"
+    ],
+    "color": "#6B4423"
+  },
+  "rust": {
+    "display_name": "Rust",
+    "description": "Iron oxide corrosion",
+    "solubility": "insoluble",
+    "adhesion": 85,
+    "layer_depth": "embedded",
+    "ph": 3,
+    "heat_response": "neutral",
+    "difficulty": 5,
+    "surface_types": [
+      "metal",
+      "concrete",
+      "tile"
+    ],
+    "requires": "acidic",
+    "color": "#B7410E"
+  },
+  "soap_scum": {
+    "display_name": "Soap Scum",
+    "description": "Mineral deposits from hard water and soap",
+    "solubility": "insoluble",
+    "adhesion": 70,
+    "layer_depth": "surface",
+    "ph": 9,
+    "heat_response": "neutral",
+    "difficulty": 3,
+    "surface_types": [
+      "glass",
+      "tile",
+      "porcelain",
+      "plastic"
+    ],
+    "requires": "acidic",
+    "color": "#E8E8E8"
+  },
+  "coffee": {
+    "display_name": "Coffee Stain",
+    "description": "Dried coffee residue",
+    "solubility": "water",
+    "adhesion": 40,
+    "layer_depth": "stained",
+    "ph": 5,
+    "heat_response": "sets",
+    "difficulty": 3,
+    "surface_types": [
+      "fabric",
+      "carpet",
+      "wood",
+      "ceramic"
+    ],
+    "color": "#4A3728"
+  },
+  "wine": {
+    "display_name": "Red Wine",
+    "description": "Red wine stain with tannins",
+    "solubility": "water",
+    "adhesion": 55,
+    "layer_depth": "stained",
+    "ph": 3.5,
+    "heat_response": "sets",
+    "difficulty": 4,
+    "surface_types": [
+      "fabric",
+      "carpet",
+      "wood"
+    ],
+    "color": "#722F37"
+  },
+  "ink": {
+    "display_name": "Ink",
+    "description": "Pen or marker ink",
+    "solubility": "alcohol",
+    "adhesion": 65,
+    "layer_depth": "stained",
+    "ph": 7,
+    "heat_response": "sets",
+    "difficulty": 4,
+    "surface_types": [
+      "fabric",
+      "plastic",
+      "wood",
+      "skin"
+    ],
+    "color": "#1A1A2E"
+  },
+  "blood": {
+    "display_name": "Blood",
+    "description": "Protein-based biological stain",
+    "solubility": "water",
+    "adhesion": 50,
+    "layer_depth": "stained",
+    "ph": 7.4,
+    "heat_response": "sets",
+    "difficulty": 4,
+    "surface_types": [
+      "fabric",
+      "carpet",
+      "wood",
+      "concrete"
+    ],
+    "requires": "enzyme",
+    "color": "#8B0000"
+  },
+  "grass": {
+    "display_name": "Grass Stain",
+    "description": "Chlorophyll and plant matter",
+    "solubility": "alcohol",
+    "adhesion": 45,
+    "layer_depth": "stained",
+    "ph": 6,
+    "heat_response": "sets",
+    "difficulty": 3,
+    "surface_types": [
+      "fabric",
+      "carpet",
+      "concrete"
+    ],
+    "requires": "enzyme",
+    "color": "#355E3B"
+  },
+  "oil": {
+    "display_name": "Motor Oil",
+    "description": "Petroleum-based oil",
+    "solubility": "oil",
+    "adhesion": 70,
+    "layer_depth": "embedded",
+    "ph": 7,
+    "heat_response": "neutral",
+    "difficulty": 4,
+    "surface_types": [
+      "concrete",
+      "metal",
+      "fabric",
+      "asphalt"
+    ],
+    "color": "#1C1C1C"
+  },
+  "paint_wet": {
+    "display_name": "Wet Paint",
+    "description": "Fresh latex paint",
+    "solubility": "water",
+    "adhesion": 30,
+    "layer_depth": "surface",
+    "ph": 8,
+    "heat_response": "neutral",
+    "difficulty": 2,
+    "surface_types": [
+      "all"
+    ],
+    "time_sensitive": true,
+    "color": "#FFFFFF"
+  },
+  "paint_dried": {
+    "display_name": "Dried Paint",
+    "description": "Cured latex or oil paint",
+    "solubility": "insoluble",
+    "adhesion": 90,
+    "layer_depth": "embedded",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 5,
+    "surface_types": [
+      "all"
+    ],
+    "requires": "scraping",
+    "color": "#CCCCCC"
+  },
+  "gum": {
+    "display_name": "Chewing Gum",
+    "description": "Sticky gum residue",
+    "solubility": "insoluble",
+    "adhesion": 85,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 4,
+    "surface_types": [
+      "concrete",
+      "carpet",
+      "fabric",
+      "wood"
+    ],
+    "requires": "cold",
+    "color": "#FFB6C1"
+  },
+  "wax": {
+    "display_name": "Candle Wax",
+    "description": "Hardened wax drips",
+    "solubility": "oil",
+    "adhesion": 60,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 3,
+    "surface_types": [
+      "fabric",
+      "wood",
+      "carpet",
+      "tile"
+    ],
+    "requires": "heat",
+    "color": "#FFFDD0"
+  },
+  "mold": {
+    "display_name": "Mold",
+    "description": "Fungal growth",
+    "solubility": "water",
+    "adhesion": 75,
+    "layer_depth": "embedded",
+    "ph": 5,
+    "heat_response": "neutral",
+    "difficulty": 4,
+    "surface_types": [
+      "tile",
+      "grout",
+      "wood",
+      "drywall"
+    ],
+    "requires": "bleach",
+    "health_hazard": true,
+    "color": "#2F4F4F"
+  },
+  "mildew": {
+    "display_name": "Mildew",
+    "description": "Surface fungal growth",
+    "solubility": "water",
+    "adhesion": 55,
+    "layer_depth": "surface",
+    "ph": 5,
+    "heat_response": "neutral",
+    "difficulty": 3,
+    "surface_types": [
+      "tile",
+      "grout",
+      "fabric",
+      "vinyl"
+    ],
+    "requires": "bleach",
+    "color": "#556B2F"
+  },
+  "lime_scale": {
+    "display_name": "Lime Scale",
+    "description": "Calcium carbonate buildup",
+    "solubility": "insoluble",
+    "adhesion": 80,
+    "layer_depth": "embedded",
+    "ph": 9,
+    "heat_response": "neutral",
+    "difficulty": 4,
+    "surface_types": [
+      "metal",
+      "glass",
+      "tile",
+      "porcelain"
+    ],
+    "requires": "acidic",
+    "color": "#F5F5DC"
+  },
+  "hard_water": {
+    "display_name": "Hard Water Spots",
+    "description": "Mineral deposit rings",
+    "solubility": "insoluble",
+    "adhesion": 50,
+    "layer_depth": "surface",
+    "ph": 8,
+    "heat_response": "neutral",
+    "difficulty": 2,
+    "surface_types": [
+      "glass",
+      "metal",
+      "tile"
+    ],
+    "requires": "acidic",
+    "color": "#D3D3D3"
+  },
+  "graffiti": {
+    "display_name": "Graffiti",
+    "description": "Spray paint on surfaces",
+    "solubility": "insoluble",
+    "adhesion": 95,
+    "layer_depth": "embedded",
+    "ph": 7,
+    "heat_response": "neutral",
+    "difficulty": 5,
+    "surface_types": [
+      "concrete",
+      "brick",
+      "metal",
+      "wood"
+    ],
+    "requires": "solvent",
+    "color": "#FF4500"
+  },
+  "tar": {
+    "display_name": "Tar",
+    "description": "Road tar and asphalt",
+    "solubility": "oil",
+    "adhesion": 90,
+    "layer_depth": "embedded",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 5,
+    "surface_types": [
+      "metal",
+      "concrete",
+      "fabric"
+    ],
+    "requires": "solvent",
+    "color": "#1C1C1C"
+  },
+  "soot": {
+    "display_name": "Soot",
+    "description": "Black carbon residue from fire",
+    "solubility": "insoluble",
+    "adhesion": 40,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "neutral",
+    "difficulty": 3,
+    "surface_types": [
+      "all"
+    ],
+    "technique": "dry_wipe_first",
+    "color": "#1A1A1A"
+  },
+  "food_grease": {
+    "display_name": "Food Grease",
+    "description": "Baked-on cooking grease",
+    "solubility": "oil",
+    "adhesion": 75,
+    "layer_depth": "embedded",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 4,
+    "surface_types": [
+      "metal",
+      "glass",
+      "ceramic"
+    ],
+    "requires": "degreaser",
+    "color": "#8B4513"
+  },
+  "pet_urine": {
+    "display_name": "Pet Urine",
+    "description": "Animal urine stain and odor",
+    "solubility": "water",
+    "adhesion": 45,
+    "layer_depth": "stained",
+    "ph": 6,
+    "heat_response": "sets",
+    "difficulty": 4,
+    "surface_types": [
+      "carpet",
+      "fabric",
+      "wood",
+      "concrete"
+    ],
+    "requires": "enzyme",
+    "has_odor": true,
+    "color": "#DAA520"
+  },
+  "vomit": {
+    "display_name": "Vomit",
+    "description": "Biological waste",
+    "solubility": "water",
+    "adhesion": 35,
+    "layer_depth": "surface",
+    "ph": 2,
+    "heat_response": "sets",
+    "difficulty": 3,
+    "surface_types": [
+      "carpet",
+      "fabric",
+      "tile",
+      "wood"
+    ],
+    "requires": "enzyme",
+    "has_odor": true,
+    "color": "#9ACD32"
+  },
+  "bird_droppings": {
+    "display_name": "Bird Droppings",
+    "description": "Acidic bird waste",
+    "solubility": "water",
+    "adhesion": 60,
+    "layer_depth": "surface",
+    "ph": 3,
+    "heat_response": "sets",
+    "difficulty": 3,
+    "surface_types": [
+      "metal",
+      "concrete",
+      "glass",
+      "plastic"
+    ],
+    "requires": "enzyme",
+    "color": "#F5F5F5"
+  },
+  "tree_sap": {
+    "display_name": "Tree Sap",
+    "description": "Sticky resin from trees",
+    "solubility": "alcohol",
+    "adhesion": 80,
+    "layer_depth": "surface",
+    "ph": 4,
+    "heat_response": "softens",
+    "difficulty": 4,
+    "surface_types": [
+      "metal",
+      "glass",
+      "plastic",
+      "fabric"
+    ],
+    "color": "#D2691E"
+  },
+  "adhesive_residue": {
+    "display_name": "Adhesive Residue",
+    "description": "Sticky tape or sticker residue",
+    "solubility": "oil",
+    "adhesion": 70,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "softens",
+    "difficulty": 3,
+    "surface_types": [
+      "glass",
+      "plastic",
+      "metal",
+      "wood"
+    ],
+    "requires": "solvent",
+    "color": "#F0E68C"
+  },
+  "algae": {
+    "display_name": "Algae",
+    "description": "Green growth on wet surfaces",
+    "solubility": "water",
+    "adhesion": 55,
+    "layer_depth": "surface",
+    "ph": 7,
+    "heat_response": "neutral",
+    "difficulty": 3,
+    "surface_types": [
+      "concrete",
+      "tile",
+      "stone",
+      "plastic"
+    ],
+    "requires": "bleach",
+    "color": "#228B22"
+  }
+}

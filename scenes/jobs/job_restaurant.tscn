@@ -1,0 +1,89 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/job_location.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/cleaning/cleanable_surface.gd" id="2_surface"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor"]
+size = Vector3(10, 0.2, 8)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_floor"]
+size = Vector3(10, 0.2, 8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_counter"]
+size = Vector3(6, 0.9, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_fryer"]
+size = Vector3(1.2, 1.2, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_grill"]
+size = Vector3(2, 0.9, 0.8)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_floor"]
+albedo_color = Color(0.5, 0.5, 0.55, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_steel"]
+albedo_color = Color(0.7, 0.7, 0.75, 1)
+
+[node name="JobRestaurantKitchen" type="Node3D"]
+script = ExtResource("1_script")
+job_template_id = "restaurant_kitchen"
+required_cleanliness = 95.0
+time_limit = 600
+base_reward = 150
+bonus_reward = 50
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+mesh = SubResource("BoxMesh_floor")
+surface_material_override/0 = SubResource("StandardMaterial3D_floor")
+
+[node name="FloorSurface" type="Node3D" parent="Floor"]
+script = ExtResource("2_surface")
+surface_type = "tile"
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Floor"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor/StaticBody3D"]
+shape = SubResource("BoxShape3D_floor")
+
+[node name="PrepCounter" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, -3)
+mesh = SubResource("BoxMesh_counter")
+surface_material_override/0 = SubResource("StandardMaterial3D_steel")
+
+[node name="CounterSurface" type="Node3D" parent="PrepCounter"]
+script = ExtResource("2_surface")
+surface_type = "metal"
+
+[node name="Fryer1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 0.6, -3)
+mesh = SubResource("BoxMesh_fryer")
+surface_material_override/0 = SubResource("StandardMaterial3D_steel")
+
+[node name="FryerSurface" type="Node3D" parent="Fryer1"]
+script = ExtResource("2_surface")
+surface_type = "metal"
+
+[node name="Fryer2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.6, -3)
+mesh = SubResource("BoxMesh_fryer")
+surface_material_override/0 = SubResource("StandardMaterial3D_steel")
+
+[node name="FryerSurface" type="Node3D" parent="Fryer2"]
+script = ExtResource("2_surface")
+surface_type = "metal"
+
+[node name="Grill" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 2)
+mesh = SubResource("BoxMesh_grill")
+surface_material_override/0 = SubResource("StandardMaterial3D_steel")
+
+[node name="GrillSurface" type="Node3D" parent="Grill"]
+script = ExtResource("2_surface")
+surface_type = "metal"
+
+[node name="EntryPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.5)
+
+[node name="ExitPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.5)

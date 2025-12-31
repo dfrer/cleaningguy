@@ -1,0 +1,253 @@
+{
+    "_schema": {
+        "item_type": "tool | ingredient | chemical | container | consumable | upgrade",
+        "stack_limit": "max items per inventory slot",
+        "weight": "affects carrying capacity"
+    },
+    "microfiber_cloth": {
+        "display_name": "Microfiber Cloth",
+        "description": "Ultra-soft cloth that traps dust and absorbs liquid",
+        "item_type": "tool",
+        "tool_id": "microfiber_cloth",
+        "stack_limit": 5,
+        "weight": 0.1,
+        "value": 3,
+        "icon": "cloth"
+    },
+    "cotton_rag": {
+        "display_name": "Cotton Rag",
+        "description": "Basic cotton cloth for general cleaning",
+        "item_type": "tool",
+        "tool_id": "cotton_rag",
+        "stack_limit": 10,
+        "weight": 0.1,
+        "value": 1,
+        "icon": "cloth"
+    },
+    "scrub_sponge": {
+        "display_name": "Scrub Sponge",
+        "description": "Dual-sided sponge with soft and abrasive surfaces",
+        "item_type": "tool",
+        "tool_id": "scrub_sponge",
+        "stack_limit": 5,
+        "weight": 0.1,
+        "value": 2,
+        "icon": "sponge"
+    },
+    "stiff_brush": {
+        "display_name": "Stiff Brush",
+        "description": "Firm bristles for tough scrubbing",
+        "item_type": "tool",
+        "tool_id": "stiff_brush",
+        "stack_limit": 3,
+        "weight": 0.3,
+        "value": 5,
+        "icon": "brush"
+    },
+    "spray_bottle_empty": {
+        "display_name": "Empty Spray Bottle",
+        "description": "Refillable bottle for custom cleaning solutions",
+        "item_type": "container",
+        "container_type": "spray_bottle",
+        "capacity": 500,
+        "stack_limit": 3,
+        "weight": 0.2,
+        "value": 3,
+        "icon": "spray_bottle"
+    },
+    "bucket_empty": {
+        "display_name": "Empty Bucket",
+        "description": "Large container for mixing and soaking",
+        "item_type": "container",
+        "container_type": "bucket",
+        "capacity": 5000,
+        "stack_limit": 1,
+        "weight": 0.5,
+        "value": 5,
+        "icon": "bucket"
+    },
+    "water": {
+        "display_name": "Water",
+        "description": "Pure H2O - the universal solvent base",
+        "item_type": "ingredient",
+        "ingredient_id": "water",
+        "stack_limit": 100,
+        "weight": 0.01,
+        "value": 0,
+        "unit": "ml",
+        "icon": "water"
+    },
+    "white_vinegar": {
+        "display_name": "White Vinegar",
+        "description": "Mild acid for descaling and deodorizing",
+        "item_type": "ingredient",
+        "ingredient_id": "white_vinegar",
+        "stack_limit": 50,
+        "weight": 0.01,
+        "value": 1,
+        "unit": "ml",
+        "icon": "bottle"
+    },
+    "dish_soap": {
+        "display_name": "Dish Soap",
+        "description": "Gentle surfactant for everyday cleaning",
+        "item_type": "ingredient",
+        "ingredient_id": "dish_soap",
+        "stack_limit": 50,
+        "weight": 0.01,
+        "value": 1,
+        "unit": "ml",
+        "icon": "soap"
+    },
+    "isopropyl_alcohol": {
+        "display_name": "Isopropyl Alcohol",
+        "description": "70% rubbing alcohol - great for disinfecting",
+        "item_type": "ingredient",
+        "ingredient_id": "isopropyl_alcohol",
+        "stack_limit": 30,
+        "weight": 0.01,
+        "value": 2,
+        "unit": "ml",
+        "icon": "alcohol"
+    },
+    "citric_acid": {
+        "display_name": "Citric Acid",
+        "description": "Natural acid from citrus fruits",
+        "item_type": "ingredient",
+        "ingredient_id": "citric_acid",
+        "stack_limit": 20,
+        "weight": 0.02,
+        "value": 3,
+        "unit": "g",
+        "icon": "powder"
+    },
+    "baking_soda": {
+        "display_name": "Baking Soda",
+        "description": "Mild abrasive and deodorizer",
+        "item_type": "ingredient",
+        "ingredient_id": "baking_soda",
+        "stack_limit": 30,
+        "weight": 0.02,
+        "value": 1,
+        "unit": "g",
+        "icon": "powder"
+    },
+    "bleach": {
+        "display_name": "Chlorine Bleach",
+        "description": "Powerful disinfectant and whitener - use with caution!",
+        "item_type": "ingredient",
+        "ingredient_id": "bleach",
+        "stack_limit": 20,
+        "weight": 0.01,
+        "value": 2,
+        "unit": "ml",
+        "dangerous": true,
+        "icon": "bleach"
+    },
+    "enzyme_cleaner": {
+        "display_name": "Enzyme Cleaner",
+        "description": "Biological enzymes for organic stains",
+        "item_type": "ingredient",
+        "ingredient_id": "enzyme_cleaner",
+        "stack_limit": 20,
+        "weight": 0.01,
+        "value": 5,
+        "unit": "ml",
+        "icon": "enzyme"
+    },
+    "all_purpose_cleaner_bottle": {
+        "display_name": "All-Purpose Cleaner",
+        "description": "Pre-mixed versatile cleaner (500ml)",
+        "item_type": "chemical",
+        "recipe_id": "all_purpose_cleaner",
+        "amount": 500,
+        "stack_limit": 3,
+        "weight": 0.5,
+        "value": 10,
+        "icon": "bottle_green"
+    },
+    "glass_cleaner_bottle": {
+        "display_name": "Glass Cleaner",
+        "description": "Pre-mixed streak-free glass cleaner (500ml)",
+        "item_type": "chemical",
+        "recipe_id": "glass_cleaner",
+        "amount": 500,
+        "stack_limit": 3,
+        "weight": 0.5,
+        "value": 12,
+        "icon": "bottle_blue"
+    },
+    "degreaser_bottle": {
+        "display_name": "Degreaser",
+        "description": "Pre-mixed grease cutter (500ml)",
+        "item_type": "chemical",
+        "recipe_id": "degreaser",
+        "amount": 500,
+        "stack_limit": 3,
+        "weight": 0.5,
+        "value": 15,
+        "icon": "bottle_orange"
+    },
+    "energy_drink": {
+        "display_name": "Energy Drink",
+        "description": "Restores 25 energy",
+        "item_type": "consumable",
+        "effect": {
+            "restore_energy": 25
+        },
+        "stack_limit": 10,
+        "weight": 0.3,
+        "value": 5,
+        "icon": "drink"
+    },
+    "sandwich": {
+        "display_name": "Sandwich",
+        "description": "Restores 50 energy",
+        "item_type": "consumable",
+        "effect": {
+            "restore_energy": 50
+        },
+        "stack_limit": 5,
+        "weight": 0.3,
+        "value": 8,
+        "icon": "food"
+    },
+    "coffee": {
+        "display_name": "Coffee",
+        "description": "Restores 15 energy, temporarily speeds work by 10%",
+        "item_type": "consumable",
+        "effect": {
+            "restore_energy": 15,
+            "temp_speed_boost": 1.1,
+            "duration": 300
+        },
+        "stack_limit": 10,
+        "weight": 0.2,
+        "value": 3,
+        "icon": "coffee"
+    },
+    "storage_upgrade_1": {
+        "display_name": "Storage Shelf",
+        "description": "Adds 10 storage slots to your home",
+        "item_type": "upgrade",
+        "effect": {
+            "home_storage": 10
+        },
+        "stack_limit": 1,
+        "weight": 5.0,
+        "value": 100,
+        "icon": "shelf"
+    },
+    "storage_upgrade_2": {
+        "display_name": "Chemical Cabinet",
+        "description": "Adds 20 storage slots for chemicals",
+        "item_type": "upgrade",
+        "effect": {
+            "chemical_storage": 20
+        },
+        "stack_limit": 1,
+        "weight": 8.0,
+        "value": 200,
+        "icon": "cabinet"
+    }
+}

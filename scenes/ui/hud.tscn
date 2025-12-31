@@ -1,0 +1,149 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_script"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_script")
+
+[node name="TopBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 40.0
+
+[node name="EnergyBar" type="ProgressBar" parent="TopBar"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+
+[node name="Spacer" type="Control" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimeLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+text = "08:00"
+
+[node name="Spacer2" type="Control" parent="TopBar"]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="MoneyLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+text = "$100"
+
+[node name="ToolDisplay" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = -80.0
+offset_right = 200.0
+offset_bottom = -50.0
+
+[node name="ToolIcon" type="TextureRect" parent="ToolDisplay"]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="ToolName" type="Label" parent="ToolDisplay"]
+layout_mode = 2
+text = "No Tool"
+
+[node name="ChemicalLabel" type="Label" parent="ToolDisplay"]
+layout_mode = 2
+text = ""
+
+[node name="Bottom" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -60.0
+offset_right = 200.0
+offset_bottom = -10.0
+
+[node name="Hotbar" type="HBoxContainer" parent="Bottom"]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="JobPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -220.0
+offset_top = 60.0
+offset_right = -10.0
+offset_bottom = 150.0
+
+[node name="JobLabel" type="Label" parent="JobPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 5.0
+offset_top = 5.0
+offset_right = -5.0
+offset_bottom = 25.0
+text = "Job Progress"
+horizontal_alignment = 1
+
+[node name="CleanlinessBar" type="ProgressBar" parent="JobPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 5.0
+offset_top = 30.0
+offset_right = -5.0
+offset_bottom = 50.0
+max_value = 100.0
+value = 0.0
+
+[node name="TimeRemaining" type="Label" parent="JobPanel"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 5.0
+offset_top = 55.0
+offset_right = -5.0
+offset_bottom = 75.0
+text = ""
+horizontal_alignment = 1
+
+[node name="InteractionPrompt" type="Label" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -100.0
+offset_top = -120.0
+offset_right = 100.0
+offset_bottom = -90.0
+text = "Press E to interact"
+horizontal_alignment = 1
+
+[node name="NotificationArea" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -310.0
+offset_top = 160.0
+offset_right = -10.0
+offset_bottom = 400.0

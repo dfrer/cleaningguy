@@ -1,0 +1,377 @@
+{
+    "branches": {
+        "efficiency": {
+            "display_name": "Efficiency",
+            "description": "Work faster and use less resources",
+            "icon": "clock",
+            "color": "#4CAF50"
+        },
+        "chemistry": {
+            "display_name": "Chemistry",
+            "description": "Master the art of cleaning solutions",
+            "icon": "flask",
+            "color": "#9C27B0"
+        },
+        "business": {
+            "display_name": "Business",
+            "description": "Grow your reputation and income",
+            "icon": "briefcase",
+            "color": "#FF9800"
+        }
+    },
+    "skills": {
+        "faster_cleaning_1": {
+            "branch": "efficiency",
+            "tier": 1,
+            "display_name": "Quick Scrub",
+            "description": "Clean 10% faster",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "cleaning_speed": 1.1
+            }
+        },
+        "faster_cleaning_2": {
+            "branch": "efficiency",
+            "tier": 2,
+            "display_name": "Swift Polish",
+            "description": "Clean 20% faster",
+            "cost": 2,
+            "prerequisites": [
+                "faster_cleaning_1"
+            ],
+            "effect": {
+                "cleaning_speed": 1.2
+            }
+        },
+        "faster_cleaning_3": {
+            "branch": "efficiency",
+            "tier": 3,
+            "display_name": "Lightning Wipe",
+            "description": "Clean 30% faster",
+            "cost": 3,
+            "prerequisites": [
+                "faster_cleaning_2"
+            ],
+            "effect": {
+                "cleaning_speed": 1.3
+            }
+        },
+        "less_chemical_use_1": {
+            "branch": "efficiency",
+            "tier": 1,
+            "display_name": "Economical Application",
+            "description": "Use 15% less chemicals",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "chemical_consumption": 0.85
+            }
+        },
+        "less_chemical_use_2": {
+            "branch": "efficiency",
+            "tier": 2,
+            "display_name": "Precise Dosing",
+            "description": "Use 25% less chemicals",
+            "cost": 2,
+            "prerequisites": [
+                "less_chemical_use_1"
+            ],
+            "effect": {
+                "chemical_consumption": 0.75
+            }
+        },
+        "longer_tool_life_1": {
+            "branch": "efficiency",
+            "tier": 1,
+            "display_name": "Careful Handling",
+            "description": "Tools last 20% longer",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "tool_durability": 1.2
+            }
+        },
+        "longer_tool_life_2": {
+            "branch": "efficiency",
+            "tier": 2,
+            "display_name": "Tool Master",
+            "description": "Tools last 40% longer",
+            "cost": 2,
+            "prerequisites": [
+                "longer_tool_life_1"
+            ],
+            "effect": {
+                "tool_durability": 1.4
+            }
+        },
+        "energy_conservation_1": {
+            "branch": "efficiency",
+            "tier": 1,
+            "display_name": "Endurance Training",
+            "description": "Use 15% less energy",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "energy_drain": 0.85
+            }
+        },
+        "energy_conservation_2": {
+            "branch": "efficiency",
+            "tier": 2,
+            "display_name": "Tireless Worker",
+            "description": "Use 30% less energy",
+            "cost": 3,
+            "prerequisites": [
+                "energy_conservation_1"
+            ],
+            "effect": {
+                "energy_drain": 0.7
+            }
+        },
+        "quick_switch": {
+            "branch": "efficiency",
+            "tier": 2,
+            "display_name": "Quick Switch",
+            "description": "Instant tool swapping",
+            "cost": 2,
+            "prerequisites": [
+                "faster_cleaning_1"
+            ],
+            "effect": {
+                "tool_swap_instant": true
+            }
+        },
+        "better_mixing_1": {
+            "branch": "chemistry",
+            "tier": 1,
+            "display_name": "Apprentice Chemist",
+            "description": "Mixed cleaners are 10% more effective",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "mix_effectiveness": 1.1
+            }
+        },
+        "better_mixing_2": {
+            "branch": "chemistry",
+            "tier": 2,
+            "display_name": "Expert Chemist",
+            "description": "Mixed cleaners are 25% more effective",
+            "cost": 2,
+            "prerequisites": [
+                "better_mixing_1"
+            ],
+            "effect": {
+                "mix_effectiveness": 1.25
+            }
+        },
+        "recipe_intuition_1": {
+            "branch": "chemistry",
+            "tier": 1,
+            "display_name": "Recipe Intuition",
+            "description": "See hints for undiscovered recipes",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "recipe_hints": true
+            }
+        },
+        "recipe_intuition_2": {
+            "branch": "chemistry",
+            "tier": 2,
+            "display_name": "Recipe Mastery",
+            "description": "Auto-discover similar recipes when mixing",
+            "cost": 2,
+            "prerequisites": [
+                "recipe_intuition_1"
+            ],
+            "effect": {
+                "auto_discover_recipes": true
+            }
+        },
+        "safe_handling_1": {
+            "branch": "chemistry",
+            "tier": 1,
+            "display_name": "Safety First",
+            "description": "Warnings for dangerous combinations",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "danger_warnings": true
+            }
+        },
+        "safe_handling_2": {
+            "branch": "chemistry",
+            "tier": 2,
+            "display_name": "Hazmat Certified",
+            "description": "Take 50% less damage from chemicals",
+            "cost": 2,
+            "prerequisites": [
+                "safe_handling_1"
+            ],
+            "effect": {
+                "chemical_damage_reduction": 0.5
+            }
+        },
+        "concentrate_master": {
+            "branch": "chemistry",
+            "tier": 3,
+            "display_name": "Concentrate Master",
+            "description": "Can create concentrated solutions (2x strength)",
+            "cost": 3,
+            "prerequisites": [
+                "better_mixing_2"
+            ],
+            "effect": {
+                "can_concentrate": true,
+                "max_strength_bonus": 2.0
+            }
+        },
+        "universal_solvent": {
+            "branch": "chemistry",
+            "tier": 3,
+            "display_name": "Universal Solvent",
+            "description": "All cleaners work slightly on all stains",
+            "cost": 4,
+            "prerequisites": [
+                "better_mixing_2"
+            ],
+            "effect": {
+                "universal_base_effectiveness": 0.25
+            }
+        },
+        "better_rates_1": {
+            "branch": "business",
+            "tier": 1,
+            "display_name": "Negotiator",
+            "description": "Earn 10% more from jobs",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "pay_multiplier": 1.1
+            }
+        },
+        "better_rates_2": {
+            "branch": "business",
+            "tier": 2,
+            "display_name": "Premium Service",
+            "description": "Earn 25% more from jobs",
+            "cost": 2,
+            "prerequisites": [
+                "better_rates_1"
+            ],
+            "effect": {
+                "pay_multiplier": 1.25
+            }
+        },
+        "fast_reputation_1": {
+            "branch": "business",
+            "tier": 1,
+            "display_name": "Word of Mouth",
+            "description": "Gain 15% more reputation",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "reputation_gain": 1.15
+            }
+        },
+        "fast_reputation_2": {
+            "branch": "business",
+            "tier": 2,
+            "display_name": "Famous Cleaner",
+            "description": "Gain 30% more reputation",
+            "cost": 2,
+            "prerequisites": [
+                "fast_reputation_1"
+            ],
+            "effect": {
+                "reputation_gain": 1.3
+            }
+        },
+        "client_connections_1": {
+            "branch": "business",
+            "tier": 1,
+            "display_name": "Networking",
+            "description": "2 more jobs available each day",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "extra_jobs": 2
+            }
+        },
+        "client_connections_2": {
+            "branch": "business",
+            "tier": 2,
+            "display_name": "Rolodex",
+            "description": "5 more jobs available each day",
+            "cost": 2,
+            "prerequisites": [
+                "client_connections_1"
+            ],
+            "effect": {
+                "extra_jobs": 5
+            }
+        },
+        "time_management_1": {
+            "branch": "business",
+            "tier": 1,
+            "display_name": "Time Management",
+            "description": "15% more time on timed jobs",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "time_limit_bonus": 1.15
+            }
+        },
+        "time_management_2": {
+            "branch": "business",
+            "tier": 2,
+            "display_name": "Deadline Extensions",
+            "description": "30% more time on timed jobs",
+            "cost": 2,
+            "prerequisites": [
+                "time_management_1"
+            ],
+            "effect": {
+                "time_limit_bonus": 1.3
+            }
+        },
+        "bulk_discount_1": {
+            "branch": "business",
+            "tier": 1,
+            "display_name": "Bulk Buyer",
+            "description": "10% discount at stores",
+            "cost": 1,
+            "prerequisites": [],
+            "effect": {
+                "shop_discount": 0.9
+            }
+        },
+        "bulk_discount_2": {
+            "branch": "business",
+            "tier": 2,
+            "display_name": "Wholesale Account",
+            "description": "20% discount at stores",
+            "cost": 2,
+            "prerequisites": [
+                "bulk_discount_1"
+            ],
+            "effect": {
+                "shop_discount": 0.8
+            }
+        }
+    },
+    "xp_per_level": [
+        0,
+        100,
+        250,
+        500,
+        1000,
+        1500,
+        2500,
+        4000,
+        6000,
+        10000
+    ]
+}

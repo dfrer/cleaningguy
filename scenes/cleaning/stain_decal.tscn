@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cleaning/stain.gd" id="1_stain"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
+transparency = 1
+albedo_color = Color(0.5, 0.3, 0.2, 0.8)
+
+[node name="StainDecal" type="Node3D"]
+script = ExtResource("1_stain")
+
+[node name="Decal" type="Decal" parent="."]
+size = Vector3(0.3, 0.1, 0.3)
+cull_mask = 1048575
+
+[node name="StainMesh" type="MeshInstance3D" parent="."]
+visible = false

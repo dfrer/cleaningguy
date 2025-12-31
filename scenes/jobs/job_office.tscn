@@ -1,0 +1,82 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/job_location.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/cleaning/cleanable_surface.gd" id="2_surface"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_floor"]
+size = Vector3(8, 0.2, 10)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_floor"]
+size = Vector3(8, 0.2, 10)
+
+[sub_resource type="BoxMesh" id="BoxMesh_desk"]
+size = Vector3(1.5, 0.8, 0.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_window"]
+size = Vector3(3, 2, 0.1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_floor"]
+albedo_color = Color(0.4, 0.45, 0.5, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_desk"]
+albedo_color = Color(0.5, 0.4, 0.3, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_window"]
+albedo_color = Color(0.6, 0.7, 0.85, 1)
+transparency = 1
+albedo_color.a = 0.3
+
+[node name="JobOffice" type="Node3D"]
+script = ExtResource("1_script")
+job_template_id = "office_cleaning"
+required_cleanliness = 85.0
+time_limit = 450
+base_reward = 80
+bonus_reward = 30
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+mesh = SubResource("BoxMesh_floor")
+surface_material_override/0 = SubResource("StandardMaterial3D_floor")
+
+[node name="FloorSurface" type="Node3D" parent="Floor"]
+script = ExtResource("2_surface")
+surface_type = "carpet"
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Floor"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor/StaticBody3D"]
+shape = SubResource("BoxShape3D_floor")
+
+[node name="Desk1" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0.4, -3)
+mesh = SubResource("BoxMesh_desk")
+surface_material_override/0 = SubResource("StandardMaterial3D_desk")
+
+[node name="DeskSurface" type="Node3D" parent="Desk1"]
+script = ExtResource("2_surface")
+surface_type = "wood"
+
+[node name="Desk2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0.4, -3)
+mesh = SubResource("BoxMesh_desk")
+surface_material_override/0 = SubResource("StandardMaterial3D_desk")
+
+[node name="DeskSurface" type="Node3D" parent="Desk2"]
+script = ExtResource("2_surface")
+surface_type = "wood"
+
+[node name="Window" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -5)
+mesh = SubResource("BoxMesh_window")
+surface_material_override/0 = SubResource("StandardMaterial3D_window")
+
+[node name="WindowSurface" type="Node3D" parent="Window"]
+script = ExtResource("2_surface")
+surface_type = "glass"
+
+[node name="EntryPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)
+
+[node name="ExitPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 5)

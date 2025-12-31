@@ -1,0 +1,411 @@
+{
+	"_schema": {
+		"ph_contribution": "0-14, affects final mixture pH",
+		"solvent_type": "water | oil | alcohol | solvent",
+		"strength": "0-100, concentration/potency",
+		"properties": "array of special effects",
+		"danger_level": "0-10, safety risk",
+		"incompatible_with": "array of ingredient IDs that create dangerous reactions"
+	},
+	"water": {
+		"display_name": "Water",
+		"description": "Pure H2O - the universal solvent base",
+		"ph_contribution": 7.0,
+		"solvent_type": "water",
+		"strength": 5,
+		"properties": [],
+		"cost": 0,
+		"danger_level": 0,
+		"icon": "water",
+		"color": "#ADD8E6"
+	},
+	"isopropyl_alcohol": {
+		"display_name": "Isopropyl Alcohol",
+		"description": "70% rubbing alcohol - great for disinfecting",
+		"ph_contribution": 7.0,
+		"solvent_type": "alcohol",
+		"strength": 50,
+		"properties": [
+			"disinfectant",
+            "fast_evaporation"
+		],
+		"cost": 5,
+		"danger_level": 3,
+		"flammable": true,
+		"icon": "alcohol",
+		"color": "#E0E0E0"
+	},
+	"denatured_alcohol": {
+		"display_name": "Denatured Alcohol",
+		"description": "Industrial alcohol solvent",
+		"ph_contribution": 7.0,
+		"solvent_type": "alcohol",
+		"strength": 80,
+		"properties": [
+			"fast_evaporation",
+            "streak_free"
+		],
+		"cost": 8,
+		"danger_level": 5,
+		"flammable": true,
+		"icon": "alcohol",
+		"color": "#D0D0D0"
+	},
+	"mineral_spirits": {
+		"display_name": "Mineral Spirits",
+		"description": "Petroleum-based solvent for oil and grease",
+		"ph_contribution": 7.0,
+		"solvent_type": "oil",
+		"strength": 75,
+		"properties": [
+			"degreaser",
+            "paint_thinner"
+		],
+		"cost": 12,
+		"danger_level": 6,
+		"flammable": true,
+		"requires_ventilation": true,
+		"icon": "solvent",
+		"color": "#F5F5DC"
+	},
+	"acetone": {
+		"display_name": "Acetone",
+		"description": "Powerful solvent for adhesives and paint",
+		"ph_contribution": 7.0,
+		"solvent_type": "solvent",
+		"strength": 90,
+		"properties": [
+			"fast_evaporation",
+            "adhesive_remover"
+		],
+		"cost": 10,
+		"danger_level": 7,
+		"flammable": true,
+		"damages": [
+			"plastic",
+            "fabric"
+		],
+		"icon": "solvent",
+		"color": "#F0F0F0"
+	},
+	"white_vinegar": {
+		"display_name": "White Vinegar",
+		"description": "Mild acid for descaling and deodorizing",
+		"ph_contribution": 2.5,
+		"solvent_type": "water",
+		"strength": 30,
+		"properties": [
+			"acidic",
+			"deodorizer",
+            "descaler"
+		],
+		"cost": 2,
+		"danger_level": 1,
+		"incompatible_with": [
+            "bleach"
+		],
+		"icon": "acid",
+		"color": "#FFFACD"
+	},
+	"citric_acid": {
+		"display_name": "Citric Acid",
+		"description": "Natural acid from citrus fruits",
+		"ph_contribution": 2.0,
+		"solvent_type": "water",
+		"strength": 45,
+		"properties": [
+			"acidic",
+			"descaler",
+            "rust_remover"
+		],
+		"cost": 6,
+		"danger_level": 2,
+		"incompatible_with": [
+            "bleach"
+		],
+		"icon": "acid",
+		"color": "#FFF8DC"
+	},
+	"hydrochloric_acid": {
+		"display_name": "Hydrochloric Acid",
+		"description": "Strong acid for heavy mineral deposits",
+		"ph_contribution": 1.0,
+		"solvent_type": "water",
+		"strength": 95,
+		"properties": [
+			"acidic",
+			"descaler",
+            "rust_remover"
+		],
+		"cost": 15,
+		"danger_level": 9,
+		"requires_protection": true,
+		"requires_ventilation": true,
+		"damages": [
+			"metal",
+			"marble",
+            "grout"
+		],
+		"incompatible_with": [
+			"bleach",
+            "ammonia"
+		],
+		"icon": "acid",
+		"color": "#FFFFE0"
+	},
+	"baking_soda": {
+		"display_name": "Baking Soda",
+		"description": "Mild abrasive and deodorizer",
+		"ph_contribution": 9.0,
+		"solvent_type": "water",
+		"strength": 20,
+		"properties": [
+			"basic",
+			"abrasive",
+            "deodorizer"
+		],
+		"cost": 2,
+		"danger_level": 0,
+		"icon": "powder",
+		"color": "#FFFFFF"
+	},
+	"ammonia": {
+		"display_name": "Ammonia",
+		"description": "Strong alkaline cleaner for grease",
+		"ph_contribution": 11.0,
+		"solvent_type": "water",
+		"strength": 70,
+		"properties": [
+			"basic",
+			"degreaser",
+            "streak_free"
+		],
+		"cost": 5,
+		"danger_level": 6,
+		"requires_ventilation": true,
+		"incompatible_with": [
+            "bleach"
+		],
+		"icon": "base",
+		"color": "#E6E6FA"
+	},
+	"sodium_hydroxide": {
+		"display_name": "Sodium Hydroxide (Lye)",
+		"description": "Very strong base for heavy-duty cleaning",
+		"ph_contribution": 14.0,
+		"solvent_type": "water",
+		"strength": 95,
+		"properties": [
+			"basic",
+			"degreaser",
+            "drain_opener"
+		],
+		"cost": 10,
+		"danger_level": 9,
+		"requires_protection": true,
+		"damages": [
+			"aluminum",
+            "skin"
+		],
+		"incompatible_with": [
+            "acids"
+		],
+		"icon": "base",
+		"color": "#F5F5F5"
+	},
+	"dish_soap": {
+		"display_name": "Dish Soap",
+		"description": "Gentle surfactant for everyday cleaning",
+		"ph_contribution": 7.0,
+		"solvent_type": "water",
+		"strength": 25,
+		"properties": [
+			"surfactant",
+			"foaming",
+            "degreaser"
+		],
+		"cost": 3,
+		"danger_level": 0,
+		"icon": "soap",
+		"color": "#98FB98"
+	},
+	"castile_soap": {
+		"display_name": "Castile Soap",
+		"description": "Natural olive oil-based soap",
+		"ph_contribution": 9.0,
+		"solvent_type": "water",
+		"strength": 30,
+		"properties": [
+			"surfactant",
+			"natural",
+            "gentle"
+		],
+		"cost": 8,
+		"danger_level": 0,
+		"icon": "soap",
+		"color": "#FFFACD"
+	},
+	"enzyme_cleaner": {
+		"display_name": "Enzyme Cleaner",
+		"description": "Biological enzymes that break down organic matter",
+		"ph_contribution": 7.0,
+		"solvent_type": "water",
+		"strength": 60,
+		"properties": [
+			"enzyme",
+			"odor_eliminator",
+            "stain_remover"
+		],
+		"cost": 12,
+		"danger_level": 1,
+		"effective_against": [
+			"blood",
+			"urine",
+			"vomit",
+			"grass",
+            "food"
+		],
+		"icon": "enzyme",
+		"color": "#90EE90"
+	},
+	"bleach": {
+		"display_name": "Chlorine Bleach",
+		"description": "Powerful disinfectant and whitener",
+		"ph_contribution": 12.0,
+		"solvent_type": "water",
+		"strength": 85,
+		"properties": [
+			"disinfectant",
+			"whitener",
+            "mold_killer"
+		],
+		"cost": 4,
+		"danger_level": 7,
+		"requires_ventilation": true,
+		"damages": [
+			"colored_fabric",
+            "metal"
+		],
+		"incompatible_with": [
+			"ammonia",
+			"white_vinegar",
+			"citric_acid",
+            "hydrochloric_acid"
+		],
+		"icon": "bleach",
+		"color": "#F0FFF0"
+	},
+	"hydrogen_peroxide": {
+		"display_name": "Hydrogen Peroxide",
+		"description": "Gentle oxidizer and disinfectant",
+		"ph_contribution": 6.0,
+		"solvent_type": "water",
+		"strength": 40,
+		"properties": [
+			"oxidizer",
+			"disinfectant",
+            "whitener"
+		],
+		"cost": 5,
+		"danger_level": 2,
+		"icon": "oxidizer",
+		"color": "#F5FFFA"
+	},
+	"borax": {
+		"display_name": "Borax",
+		"description": "Natural mineral cleaning booster",
+		"ph_contribution": 9.3,
+		"solvent_type": "water",
+		"strength": 35,
+		"properties": [
+			"basic",
+			"water_softener",
+            "deodorizer"
+		],
+		"cost": 6,
+		"danger_level": 2,
+		"icon": "powder",
+		"color": "#FFFAF0"
+	},
+	"washing_soda": {
+		"display_name": "Washing Soda",
+		"description": "Sodium carbonate for heavy cleaning",
+		"ph_contribution": 11.0,
+		"solvent_type": "water",
+		"strength": 50,
+		"properties": [
+			"basic",
+			"degreaser",
+            "water_softener"
+		],
+		"cost": 5,
+		"danger_level": 3,
+		"icon": "powder",
+		"color": "#FAFAD2"
+	},
+	"glycerin": {
+		"display_name": "Glycerin",
+		"description": "Moisturizing agent and stain pre-treater",
+		"ph_contribution": 7.0,
+		"solvent_type": "water",
+		"strength": 15,
+		"properties": [
+			"lubricant",
+            "stain_loosener"
+		],
+		"cost": 7,
+		"danger_level": 0,
+		"icon": "liquid",
+		"color": "#FFF8DC"
+	},
+	"essential_oil_lemon": {
+		"display_name": "Lemon Essential Oil",
+		"description": "Natural degreaser with fresh scent",
+		"ph_contribution": 7.0,
+		"solvent_type": "oil",
+		"strength": 20,
+		"properties": [
+			"degreaser",
+			"fragrance",
+            "natural"
+		],
+		"cost": 10,
+		"danger_level": 1,
+		"icon": "oil",
+		"color": "#FFFACD"
+	},
+	"essential_oil_tea_tree": {
+		"display_name": "Tea Tree Oil",
+		"description": "Natural antimicrobial oil",
+		"ph_contribution": 7.0,
+		"solvent_type": "oil",
+		"strength": 25,
+		"properties": [
+			"disinfectant",
+			"antifungal",
+            "natural"
+		],
+		"cost": 12,
+		"danger_level": 2,
+		"icon": "oil",
+		"color": "#F5FFFA"
+	},
+	"abrasive_powder": {
+		"display_name": "Abrasive Powder",
+		"description": "Fine grit for scrubbing tough stains",
+		"ph_contribution": 7.0,
+		"solvent_type": "water",
+		"strength": 40,
+		"properties": [
+            "abrasive"
+		],
+		"cost": 4,
+		"danger_level": 1,
+		"damages": [
+			"glass",
+            "polished_surfaces"
+		],
+		"icon": "powder",
+		"color": "#D3D3D3"
+	}
+}

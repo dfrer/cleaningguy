@@ -1,0 +1,334 @@
+{
+    "_schema": {
+        "job_type": "residential | commercial | outdoor",
+        "required_cleanliness": "0-100 percent to complete",
+        "time_limit": "seconds, 0 = no limit",
+        "base_reward": "money for completion",
+        "bonus_reward": "extra for perfect/fast completion",
+        "reputation_required": "0-100, minimum rep to unlock"
+    },
+    "kitchen_cleanup": {
+        "display_name": "Kitchen Cleanup",
+        "description": "Clean a family kitchen after a week of cooking",
+        "job_type": "residential",
+        "location_scene": "job_house_kitchen",
+        "required_cleanliness": 85,
+        "time_limit": 600,
+        "base_reward": 50,
+        "bonus_reward": 20,
+        "reputation_required": 0,
+        "difficulty": 2,
+        "stain_types": [
+            "grease",
+            "food_grease",
+            "dust",
+            "hard_water"
+        ],
+        "stain_count": {
+            "min": 8,
+            "max": 15
+        },
+        "surfaces": [
+            "counter",
+            "stovetop",
+            "sink",
+            "floor"
+        ]
+    },
+    "bathroom_deep_clean": {
+        "display_name": "Bathroom Deep Clean",
+        "description": "Deep clean a bathroom with mold and mineral buildup",
+        "job_type": "residential",
+        "location_scene": "job_house_bathroom",
+        "required_cleanliness": 90,
+        "time_limit": 900,
+        "base_reward": 75,
+        "bonus_reward": 30,
+        "reputation_required": 10,
+        "difficulty": 3,
+        "stain_types": [
+            "soap_scum",
+            "mold",
+            "mildew",
+            "lime_scale",
+            "hard_water"
+        ],
+        "stain_count": {
+            "min": 10,
+            "max": 20
+        },
+        "surfaces": [
+            "toilet",
+            "tub",
+            "sink",
+            "mirror",
+            "floor",
+            "grout"
+        ]
+    },
+    "window_washing": {
+        "display_name": "Window Washing",
+        "description": "Clean all windows and glass doors in a house",
+        "job_type": "residential",
+        "location_scene": "job_house_windows",
+        "required_cleanliness": 95,
+        "time_limit": 600,
+        "base_reward": 60,
+        "bonus_reward": 25,
+        "reputation_required": 5,
+        "difficulty": 2,
+        "stain_types": [
+            "dust",
+            "hard_water",
+            "bird_droppings"
+        ],
+        "stain_count": {
+            "min": 6,
+            "max": 12
+        },
+        "surfaces": [
+            "glass"
+        ]
+    },
+    "carpet_stain_removal": {
+        "display_name": "Carpet Stain Removal",
+        "description": "Remove tough stains from living room carpet",
+        "job_type": "residential",
+        "location_scene": "job_house_livingroom",
+        "required_cleanliness": 80,
+        "time_limit": 1200,
+        "base_reward": 100,
+        "bonus_reward": 40,
+        "reputation_required": 15,
+        "difficulty": 4,
+        "stain_types": [
+            "coffee",
+            "wine",
+            "pet_urine",
+            "mud",
+            "ink"
+        ],
+        "stain_count": {
+            "min": 4,
+            "max": 8
+        },
+        "surfaces": [
+            "carpet"
+        ]
+    },
+    "garage_floor": {
+        "display_name": "Garage Floor Cleaning",
+        "description": "Degrease and clean a messy garage floor",
+        "job_type": "residential",
+        "location_scene": "job_garage",
+        "required_cleanliness": 75,
+        "time_limit": 1500,
+        "base_reward": 80,
+        "bonus_reward": 30,
+        "reputation_required": 10,
+        "difficulty": 3,
+        "stain_types": [
+            "oil",
+            "grease",
+            "mud",
+            "rust",
+            "paint_dried"
+        ],
+        "stain_count": {
+            "min": 10,
+            "max": 20
+        },
+        "surfaces": [
+            "concrete"
+        ]
+    },
+    "restaurant_kitchen": {
+        "display_name": "Restaurant Kitchen",
+        "description": "Deep clean a commercial kitchen hood and surfaces",
+        "job_type": "commercial",
+        "location_scene": "job_restaurant_kitchen",
+        "required_cleanliness": 95,
+        "time_limit": 2400,
+        "base_reward": 200,
+        "bonus_reward": 80,
+        "reputation_required": 30,
+        "difficulty": 5,
+        "stain_types": [
+            "food_grease",
+            "grease",
+            "soot",
+            "lime_scale"
+        ],
+        "stain_count": {
+            "min": 20,
+            "max": 35
+        },
+        "surfaces": [
+            "metal",
+            "stainless_steel",
+            "tile",
+            "grout"
+        ]
+    },
+    "office_cleanup": {
+        "display_name": "Office Cleanup",
+        "description": "Clean an office floor after hours",
+        "job_type": "commercial",
+        "location_scene": "job_office",
+        "required_cleanliness": 85,
+        "time_limit": 1800,
+        "base_reward": 120,
+        "bonus_reward": 45,
+        "reputation_required": 20,
+        "difficulty": 2,
+        "stain_types": [
+            "coffee",
+            "dust",
+            "ink",
+            "mud"
+        ],
+        "stain_count": {
+            "min": 12,
+            "max": 20
+        },
+        "surfaces": [
+            "carpet",
+            "desk",
+            "glass",
+            "floor"
+        ]
+    },
+    "car_wash_exterior": {
+        "display_name": "Car Wash - Exterior",
+        "description": "Wash and detail a vehicle's exterior",
+        "job_type": "outdoor",
+        "location_scene": "job_car_exterior",
+        "required_cleanliness": 90,
+        "time_limit": 900,
+        "base_reward": 60,
+        "bonus_reward": 25,
+        "reputation_required": 5,
+        "difficulty": 2,
+        "stain_types": [
+            "mud",
+            "bird_droppings",
+            "tree_sap",
+            "dust",
+            "hard_water"
+        ],
+        "stain_count": {
+            "min": 8,
+            "max": 15
+        },
+        "surfaces": [
+            "car_paint",
+            "glass",
+            "chrome"
+        ]
+    },
+    "car_detail_interior": {
+        "display_name": "Car Detail - Interior",
+        "description": "Deep clean a vehicle's interior",
+        "job_type": "outdoor",
+        "location_scene": "job_car_interior",
+        "required_cleanliness": 85,
+        "time_limit": 1200,
+        "base_reward": 90,
+        "bonus_reward": 35,
+        "reputation_required": 15,
+        "difficulty": 3,
+        "stain_types": [
+            "coffee",
+            "dust",
+            "grease",
+            "pet_urine",
+            "mud"
+        ],
+        "stain_count": {
+            "min": 10,
+            "max": 18
+        },
+        "surfaces": [
+            "upholstery",
+            "carpet",
+            "plastic",
+            "glass"
+        ]
+    },
+    "graffiti_removal": {
+        "display_name": "Graffiti Removal",
+        "description": "Remove spray paint graffiti from walls",
+        "job_type": "outdoor",
+        "location_scene": "job_graffiti",
+        "required_cleanliness": 95,
+        "time_limit": 1800,
+        "base_reward": 150,
+        "bonus_reward": 60,
+        "reputation_required": 25,
+        "difficulty": 5,
+        "stain_types": [
+            "graffiti"
+        ],
+        "stain_count": {
+            "min": 3,
+            "max": 8
+        },
+        "surfaces": [
+            "concrete",
+            "brick",
+            "metal"
+        ]
+    },
+    "pool_deck_cleaning": {
+        "display_name": "Pool Deck Cleaning",
+        "description": "Clean algae and lime from pool area",
+        "job_type": "outdoor",
+        "location_scene": "job_pool_deck",
+        "required_cleanliness": 80,
+        "time_limit": 1500,
+        "base_reward": 110,
+        "bonus_reward": 40,
+        "reputation_required": 20,
+        "difficulty": 3,
+        "stain_types": [
+            "algae",
+            "lime_scale",
+            "mold",
+            "mildew"
+        ],
+        "stain_count": {
+            "min": 15,
+            "max": 30
+        },
+        "surfaces": [
+            "concrete",
+            "tile",
+            "stone"
+        ]
+    },
+    "sidewalk_gum_removal": {
+        "display_name": "Sidewalk Gum Removal",
+        "description": "Remove gum and stains from city sidewalk",
+        "job_type": "outdoor",
+        "location_scene": "job_sidewalk",
+        "required_cleanliness": 75,
+        "time_limit": 1200,
+        "base_reward": 70,
+        "bonus_reward": 25,
+        "reputation_required": 10,
+        "difficulty": 3,
+        "stain_types": [
+            "gum",
+            "grease",
+            "soot",
+            "mud"
+        ],
+        "stain_count": {
+            "min": 20,
+            "max": 40
+        },
+        "surfaces": [
+            "concrete"
+        ]
+    }
+}

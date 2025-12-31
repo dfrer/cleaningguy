@@ -1,0 +1,31 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/chemical_container.gd" id="1_container"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1"]
+top_radius = 0.03
+bottom_radius = 0.04
+height = 0.15
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(0.02, 0.03, 0.06)
+
+[node name="SprayBottle" type="Node3D"]
+script = ExtResource("1_container")
+container_type = "spray_bottle"
+max_capacity = 500.0
+spray_rate = 5.0
+
+[node name="BottleMesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("CylinderMesh_1")
+
+[node name="NozzleMesh" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0.03)
+mesh = SubResource("BoxMesh_1")
+
+[node name="SprayParticles" type="GPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0.09, 0.06)
+emitting = false
+amount = 20
+lifetime = 0.3
+visibility_aabb = AABB(-1, -1, -1, 2, 2, 2)

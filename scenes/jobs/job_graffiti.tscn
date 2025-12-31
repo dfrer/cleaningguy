@@ -1,0 +1,46 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/job_location.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/cleaning/cleanable_surface.gd" id="2_surface"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_wall"]
+size = Vector3(6, 4, 0.3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ground"]
+size = Vector3(8, 0.2, 4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wall"]
+albedo_color = Color(0.7, 0.65, 0.6, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
+albedo_color = Color(0.5, 0.5, 0.5, 1)
+
+[node name="JobGraffiti" type="Node3D"]
+script = ExtResource("1_script")
+job_template_id = "graffiti_removal"
+required_cleanliness = 90.0
+time_limit = 400
+base_reward = 60
+bonus_reward = 25
+
+[node name="Wall" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+mesh = SubResource("BoxMesh_wall")
+surface_material_override/0 = SubResource("StandardMaterial3D_wall")
+
+[node name="WallSurface" type="Node3D" parent="Wall"]
+script = ExtResource("2_surface")
+surface_type = "concrete"
+
+[node name="Ground" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 2)
+mesh = SubResource("BoxMesh_ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_ground")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground"]
+
+[node name="EntryPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+
+[node name="ExitPoint" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4)

@@ -1,0 +1,222 @@
+{
+    "_schema": {
+        "ingredients": "dict of ingredient_id: amount in ml",
+        "result": "expected output properties",
+        "unlock_condition": "how to unlock this recipe"
+    },
+    "all_purpose_cleaner": {
+        "display_name": "All-Purpose Cleaner",
+        "description": "Versatile cleaner for everyday messes",
+        "ingredients": {
+            "water": 400,
+            "white_vinegar": 50,
+            "dish_soap": 50
+        },
+        "result": {
+            "ph": 5.5,
+            "solvent_type": "water",
+            "strength": 35,
+            "properties": [
+                "surfactant",
+                "acidic"
+            ]
+        },
+        "unlock_condition": "starter",
+        "icon": "bottle_green"
+    },
+    "glass_cleaner": {
+        "display_name": "Glass Cleaner",
+        "description": "Streak-free shine for windows and mirrors",
+        "ingredients": {
+            "water": 350,
+            "isopropyl_alcohol": 100,
+            "white_vinegar": 50
+        },
+        "result": {
+            "ph": 5.0,
+            "solvent_type": "alcohol",
+            "strength": 40,
+            "properties": [
+                "streak_free",
+                "fast_evaporation",
+                "acidic"
+            ]
+        },
+        "unlock_condition": "starter",
+        "icon": "bottle_blue"
+    },
+    "degreaser": {
+        "display_name": "Degreaser",
+        "description": "Cuts through tough grease and oil",
+        "ingredients": {
+            "water": 300,
+            "dish_soap": 100,
+            "ammonia": 50,
+            "essential_oil_lemon": 25
+        },
+        "result": {
+            "ph": 10.0,
+            "solvent_type": "water",
+            "strength": 55,
+            "properties": [
+                "degreaser",
+                "surfactant",
+                "basic"
+            ]
+        },
+        "unlock_condition": "clean_5_grease",
+        "icon": "bottle_orange"
+    },
+    "bathroom_cleaner": {
+        "display_name": "Bathroom Cleaner",
+        "description": "Tackles soap scum and mineral deposits",
+        "ingredients": {
+            "water": 300,
+            "citric_acid": 100,
+            "dish_soap": 50,
+            "essential_oil_tea_tree": 25
+        },
+        "result": {
+            "ph": 3.0,
+            "solvent_type": "water",
+            "strength": 50,
+            "properties": [
+                "acidic",
+                "descaler",
+                "antifungal",
+                "surfactant"
+            ]
+        },
+        "unlock_condition": "complete_bathroom_job",
+        "icon": "bottle_purple"
+    },
+    "rust_remover": {
+        "display_name": "Rust Remover",
+        "description": "Dissolves rust and iron stains",
+        "ingredients": {
+            "water": 200,
+            "citric_acid": 150,
+            "white_vinegar": 100
+        },
+        "result": {
+            "ph": 2.0,
+            "solvent_type": "water",
+            "strength": 65,
+            "properties": [
+                "acidic",
+                "rust_remover"
+            ]
+        },
+        "unlock_condition": "clean_3_rust",
+        "icon": "bottle_red"
+    },
+    "enzyme_stain_remover": {
+        "display_name": "Enzyme Stain Remover",
+        "description": "Biological cleaner for organic stains",
+        "ingredients": {
+            "water": 350,
+            "enzyme_cleaner": 100,
+            "dish_soap": 25
+        },
+        "result": {
+            "ph": 7.0,
+            "solvent_type": "water",
+            "strength": 55,
+            "properties": [
+                "enzyme",
+                "odor_eliminator",
+                "surfactant"
+            ]
+        },
+        "unlock_condition": "clean_5_organic",
+        "icon": "bottle_green_dark"
+    },
+    "heavy_duty_degreaser": {
+        "display_name": "Heavy-Duty Degreaser",
+        "description": "Industrial-strength grease cutter",
+        "ingredients": {
+            "water": 200,
+            "ammonia": 100,
+            "washing_soda": 100,
+            "dish_soap": 75
+        },
+        "result": {
+            "ph": 11.5,
+            "solvent_type": "water",
+            "strength": 75,
+            "properties": [
+                "degreaser",
+                "basic",
+                "surfactant"
+            ]
+        },
+        "unlock_condition": "reputation_commercial_25",
+        "requires_protection": true,
+        "icon": "bottle_yellow"
+    },
+    "mold_killer": {
+        "display_name": "Mold Killer",
+        "description": "Eliminates mold and mildew",
+        "ingredients": {
+            "water": 300,
+            "bleach": 150,
+            "dish_soap": 25
+        },
+        "result": {
+            "ph": 11.0,
+            "solvent_type": "water",
+            "strength": 80,
+            "properties": [
+                "mold_killer",
+                "disinfectant",
+                "whitener"
+            ]
+        },
+        "unlock_condition": "clean_5_mold",
+        "requires_ventilation": true,
+        "icon": "bottle_white"
+    },
+    "lime_scale_remover": {
+        "display_name": "Lime Scale Remover",
+        "description": "Dissolves calcium and mineral buildup",
+        "ingredients": {
+            "water": 200,
+            "hydrochloric_acid": 50,
+            "citric_acid": 100
+        },
+        "result": {
+            "ph": 1.5,
+            "solvent_type": "water",
+            "strength": 85,
+            "properties": [
+                "acidic",
+                "descaler"
+            ]
+        },
+        "unlock_condition": "reputation_20",
+        "requires_protection": true,
+        "danger_level": 7,
+        "icon": "bottle_clear"
+    },
+    "natural_all_purpose": {
+        "display_name": "Natural All-Purpose",
+        "description": "Eco-friendly everyday cleaner",
+        "ingredients": {
+            "water": 350,
+            "castile_soap": 75,
+            "essential_oil_lemon": 50
+        },
+        "result": {
+            "ph": 9.0,
+            "solvent_type": "water",
+            "strength": 30,
+            "properties": [
+                "natural",
+                "surfactant",
+                "basic"
+            ]
+        },
+        "unlock_condition": "starter",
+        "icon": "bottle_tan"
+    }
+}

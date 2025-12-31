@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/cleaning/cleanable_surface.gd" id="1_surface"]
+[ext_resource type="Script" path="res://scripts/cleaning/cleaning_interaction.gd" id="2_interaction"]
+[ext_resource type="Script" path="res://scripts/cleaning/cleaning_feedback.gd" id="3_feedback"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(2, 0.1, 2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1"]
+size = Vector3(2, 0.1, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1"]
+albedo_color = Color(0.8, 0.75, 0.7, 1)
+
+[node name="TestCleanableSurface" type="Node3D"]
+
+[node name="SurfaceMesh" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_1")
+surface_material_override/0 = SubResource("StandardMaterial3D_1")
+
+[node name="CleanableSurface" type="Node3D" parent="SurfaceMesh"]
+script = ExtResource("1_surface")
+surface_type = "tile"
+
+[node name="StaticBody3D" type="StaticBody3D" parent="SurfaceMesh"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SurfaceMesh/StaticBody3D"]
+shape = SubResource("BoxShape3D_1")
+
+[node name="CleaningInteraction" type="Node" parent="."]
+script = ExtResource("2_interaction")
+
+[node name="CleaningFeedback" type="Node3D" parent="."]
+script = ExtResource("3_feedback")

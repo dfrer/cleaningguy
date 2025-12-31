@@ -1,0 +1,8 @@
+res://scenes/player/player.tscn
+res://scripts/player/player_skills.gd
+res://scripts/player/chemical_container.gd
+res://scripts/player/inventory.gd
+res://scripts/player/item_database.gd
+res://scripts/autoloads/data_manager.gd
+res://data/ingredients.json
+res://scenes/main.tscn
